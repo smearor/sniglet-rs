@@ -1,0 +1,19 @@
+[package]
+name = "sniglet"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+homepage.workspace = true
+description = "The Sniglet typeface as embedded font constants - a rounded playful display face by Haley Fiege (The League of Moveable Type), SIL Open Font License."
+
+[features]
+default = []
+# every bundled variant
+all = ["regular"]
+regular = []
+
+[dependencies]
+smearor-commons-font.workspace = true
